@@ -1,0 +1,9 @@
+{
+  "item.iron_ganancioso.xp_multiplier": "Multiplicador de XP",
+  "item.iron_ganancioso.xp_multiplier.tooltip": "Dá %s de XP por %s",
+  "message.iron_ganancioso.xp_infinite": "§c[XP] Você já tem um bônus sem prazo igual ou melhor, então o item não foi gasto.",
+  "message.iron_ganancioso.xp_global": "§e[XP] O bônus para todos já é igual ou melhor, então o item não foi gasto.",
+  "message.iron_ganancioso.block_locked": "§cVocê não pode abrir este bloco.",
+  "hud.iron_ganancioso.xp": "XP %s ativo",
+  "hud.iron_ganancioso.infinite": "infinito"
+}

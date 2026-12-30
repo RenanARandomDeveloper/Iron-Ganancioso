@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.renan.ironganancioso.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "iron_ganancioso.refmap.json",
+  "mixins": [
+    "cleaner.DroppedItemCleanerMixin",
+    "dimensions.BlockChangeDetectorMixin",
+    "itemdrop.GiveCommandMixin",
+    "jja.command.JJCAddonNoTpCommandMixin",
+    "jja.drop.JJCAddonGuaranteedDropMixin",
+    "jja.drop.JJCAddonNoCursedSpiritRewardMixin",
+    "jja.rct.JJCAddonNoEntityRCTEventsMixin",
+    "jja.rct.JJCAddonNoRCTEntityAutoServiceMixin",
+    "jja.sukuna.JJCAddonSukunaTechniquesMixin",
+    "jja.sukuna.TechniqueContextAccessor",
+    "jujutsualm.JujutsuAlmNoRepeatCTSpinMixin",
+    "jujutsualm.JujutsuAlmNoRepeatGuaranteedCTSpinMixin"
+  ],
+  "client": [
+    "jja.rct.JJCAddonDevKeyMappingsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
